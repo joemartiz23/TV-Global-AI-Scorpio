@@ -1,0 +1,14 @@
+LICENCIA DE USO GRATUITO Y PROPIETARIO (FREEWARE) - AI SCORPIO
+Copyright (c) 2026 AI Scorpio (@AIScorpioOficial). Todos los derechos reservados.
+
+1. CONCESIÓN DE USO GRATUITO:
+Se concede permiso gratuito a cualquier persona para descargar, instalar y ejecutar este software ("TV Global AI Scorpio") únicamente para uso personal, doméstico y educativo en sus propias computadoras con Linux o Windows.
+
+2. RESTRICCIONES Y PROTECCIÓN DE AUTORÍA:
+Queda estrictamente prohibido sin autorización previa y por escrito del autor (AI Scorpio):
+a) Vender, alquilar, sublicenciar o comercializar este software o paquetes derivados del mismo.
+b) Descompilar, realizar ingeniería inversa, alterar, manipular o eliminar los sistemas de seguridad, firmas de integridad o créditos de AI Scorpio.
+c) Redistribuir versiones modificadas del software haciéndolas pasar por oficiales.
+
+3. DESCARGO DE RESPONSABILIDAD Y CONTENIDO DE TERCEROS:
+Este software es una herramienta tecnológica que enlaza únicamente transmisiones abiertas públicas disponibles en Internet. AI Scorpio no aloja, retransmite ni posee derechos sobre las señales televisivas de terceros; cada cadena conserva la titularidad exclusiva de sus contenidos. El software se entrega "tal cual", sin garantías expresas o implícitas.
